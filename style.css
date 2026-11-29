@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+
+}
+body{
+    height: 3000px;
+}
+
+.container{
+    border: 2px solid black;
+    width: 500px;
+    height: 500px;
+    margin-left: 100px;
+    margin-top: 100px;
+    position: relative;
+}
+.box{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    color: white;
+}
+.box1{
+    background-color: aqua;
+}
+.box2{
+    background-color: blueviolet;
+}
+.box3{
+    background-color: brown;
+}
+.box4{
+    background:linear-gradient(yellow,red);
+    position: sticky;
+    top: 100px;
+}
